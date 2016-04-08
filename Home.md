@@ -1,0 +1,4 @@
+瀑布流实现的原理三部曲
+第一步、自定义UICollectionViewLayout并在其中重写prepareLayout方法，这个方法只能被调用一次，所有可以在这个方法中实现一些初始化方法。
+第二步、在SB上指定自定义的UICollectionViewLayout类，以及cell的重用机制。
+第三部、集成实现相应的代理方法。
